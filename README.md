@@ -8,11 +8,12 @@
 <samp><a href="#about">about</a> · <a href="#stack">stack</a> · <a href="#stats">stats</a> · <a href="#contact">contact</a></samp>
 </p>
 
+<br/>
+<br/>
 <br clear="right" />
 
 <a id="about"></a>
 <img width="100%" src="docs/assets/svg/sec-about.svg" alt="About" />
-
 <table>
 <tr>
 <td width="60%" valign="top">
@@ -27,33 +28,46 @@
 </tr>
 </table>
 
+<br/>
 <a id="stack"></a>
 <img width="100%" src="docs/assets/svg/sec-stack.svg" alt="Stack" />
 
-<table width="100%">
-<tr>
-<td width="50%" align="center" valign="top">
-<p><samp><b>🧬 languages</b></samp></p>
-<p><img src="https://skillicons.dev/icons?i=py,c,cpp,js,mysql&theme=dark" height="52" alt="Python, C, C++, JavaScript, SQL" /></p>
-</td>
-<td width="50%" align="center" valign="top">
-<p><samp><b>🧠 ai · ml · data</b></samp></p>
-<p><img src="https://skillicons.dev/icons?i=pytorch,sklearn&theme=dark" height="52" alt="PyTorch, Scikit-learn" /><br />
-<img src="https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge&logo=xgboost&logoColor=white" alt="XGBoost" /> <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" /> <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" /> <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white" alt="SciPy" /></p>
-</td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="top">
-<p><samp><b>🕸️ web · backend</b></samp></p>
-<p><img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb&theme=dark" height="52" alt="React, Node.js, Express, MongoDB" /></p>
-</td>
-<td width="50%" align="center" valign="top">
-<p><samp><b>⚙️ systems · tools</b></samp></p>
-<p><img src="https://skillicons.dev/icons?i=linux,git,cmake,vscode&theme=dark" height="52" alt="Linux, Git, CMake, VS Code" /></p>
-</td>
-</tr>
-</table>
+<p align="center">
+<samp><b>🧬 languages</b></samp><br />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/C-5C6BC0?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
+</p>
 
+<p align="center">
+<samp><b>🧠 ai · ml · data</b></samp><br />
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
+<img src="https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge&logo=xgboost&logoColor=white" alt="XGBoost" />
+<img src="https://img.shields.io/badge/Pandas-8A3FFC?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+<img src="https://img.shields.io/badge/NumPy-4DABCF?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+<img src="https://img.shields.io/badge/SciPy-0C77C2?style=for-the-badge&logo=scipy&logoColor=white" alt="SciPy" />
+</p>
+
+<p align="center">
+<samp><b>🕸️ web · backend</b></samp><br />
+<img src="https://img.shields.io/badge/React-087EA4?style=for-the-badge&logo=react&logoColor=white" alt="React" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/Express-6B7280?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+</p>
+
+<p align="center">
+<samp><b>⚙️ systems · tools</b></samp><br />
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/CMake-1E7FD0?style=for-the-badge&logo=cmake&logoColor=white" alt="CMake" />
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+</p>
+
+<br/>
 <a id="stats"></a>
 <img width="100%" src="docs/assets/svg/sec-stats.svg" alt="GitHub stats" />
 
@@ -68,14 +82,14 @@
 <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PraveenBalajiP&theme=github_dark" alt="Contribution activity" />
 </p>
 
+<br/>
 <a id="contact"></a>
 <img width="100%" src="docs/assets/svg/sec-contact.svg" alt="Contact" />
 
 <p align="center">
 <a href="https://github.com/PraveenBalajiP"><img src="https://img.shields.io/badge/GitHub-PraveenBalajiP-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
-<!-- Add your LinkedIn link, then remove the comment markers
-<a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
--->
+<a href="www.linkedin.com/in/praveen-balaji-p14"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
 </p>
 
+<br/>
 <img width="100%" src="docs/assets/svg/footer.svg" alt="Bam! That's the wrap!!" />
