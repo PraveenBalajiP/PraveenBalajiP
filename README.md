@@ -7,6 +7,7 @@
 </a>
 
 ---
+
 <br/>
 
 ## <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=1200&pause=1000&color=3fb950&repeat=false&vCenter=true&width=420&height=34&lines=ABOUT_ME" alt="ABOUT_ME" />
