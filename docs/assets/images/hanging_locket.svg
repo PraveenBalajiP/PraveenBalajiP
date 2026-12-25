@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" width="600" height="720" role="img" aria-label="Hanging Spider-Man Locket on Single Chain">
+  <defs>
+    <linearGradient id="chainGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#64748b" />
+      <stop offset="50%" stop-color="#e2e8f0" />
+      <stop offset="100%" stop-color="#475569" />
+    </linearGradient>
+
+    <linearGradient id="locketRim" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc" />
+      <stop offset="35%" stop-color="#94a3b8" />
+      <stop offset="70%" stop-color="#334155" />
+      <stop offset="100%" stop-color="#cbd5e1" />
+    </linearGradient>
+
+    <linearGradient id="spideyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff2a3c">
+        <animate attributeName="stop-color" values="#ff2a3c;#38bdf8;#ff5c72;#3b82f6;#ff2a3c" dur="6s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" stop-color="#f1f5f9">
+        <animate attributeName="stop-color" values="#f1f5f9;#ff2a3c;#e2e8f0;#38bdf8;#f1f5f9" dur="6s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#38bdf8">
+        <animate attributeName="stop-color" values="#38bdf8;#ff2a3c;#60a5fa;#ff3b4e;#38bdf8" dur="6s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+
+    <radialGradient id="locketFace" cx="48%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#1b0d14" />
+      <stop offset="65%" stop-color="#0c1018" />
+      <stop offset="100%" stop-color="#06090e" />
+    </radialGradient>
+
+    <linearGradient id="glassSheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.24" />
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+
+    <filter id="locketShadow" x="-30%" y="-20%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#020617" flood-opacity="0.55" />
+    </filter>
+
+    <filter id="softGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="locketInnerClip">
+      <path d="M 300 218
+               C 386 218 456 276 462 368
+               C 467 444 436 518 394 584
+               C 366 628 332 658 300 668
+               C 268 658 234 628 206 584
+               C 164 518 133 444 138 368
+               C 144 276 214 218 300 218 Z" />
+    </clipPath>
+
+    
+  </defs>
+
+  
+  <g fill="none" stroke="url(#chainGrad)" stroke-linecap="round">
+    <line x1="300" y1="0" x2="300" y2="122" stroke-width="6.5" stroke-dasharray="13 6" />
+    <line x1="300" y1="0" x2="300" y2="122" stroke-width="2" stroke="#f8fafc" stroke-dasharray="3 16" opacity="0.7" />
+  </g>
+
+  <g filter="url(#locketShadow)">
+    <animateTransform attributeName="transform" type="rotate"
+      values="-2.2 300 142;2.2 300 142;-2.2 300 142"
+      dur="5.2s" repeatCount="indefinite"/>
+    <g fill="none" stroke="url(#locketRim)" stroke-width="8">
+      <circle cx="300" cy="146" r="24" />
+    </g>
+    <rect x="282" y="164" width="36" height="44" rx="12" fill="url(#locketRim)" stroke="#0f172a" stroke-width="3" />
+    <circle cx="300" cy="198" r="10" fill="#0f172a" stroke="url(#locketRim)" stroke-width="4" />
+
+    <path d="M 300 202
+             C 398 202 475 266 481 368
+             C 487 450 453 529 408 598
+             C 377 646 339 678 300 689
+             C 261 678 223 646 192 598
+             C 147 529 113 450 119 368
+             C 125 266 202 202 300 202 Z" fill="url(#locketRim)" stroke="#0f172a" stroke-width="4" />
+
+    <g clip-path="url(#locketInnerClip)">
+      <rect x="115" y="210" width="370" height="470" fill="url(#locketFace)" />
+
+      <g fill="none" stroke="url(#spideyGrad)" stroke-linecap="round">
+        <g stroke-width="2.1" opacity="0.72">
+          <path d="M 300 432 Q 300 320 300 210" />
+          <path d="M 300 432 Q 254 328 202 230" />
+          <path d="M 300 432 Q 346 328 398 230" />
+          <path d="M 300 432 Q 214 366 132 315" />
+          <path d="M 300 432 Q 386 366 468 315" />
+          <path d="M 300 432 Q 204 434 125 434" />
+          <path d="M 300 432 Q 396 434 475 434" />
+          <path d="M 300 432 Q 226 512 152 575" />
+          <path d="M 300 432 Q 374 512 448 575" />
+          <path d="M 300 432 Q 264 552 238 675" />
+          <path d="M 300 432 Q 336 552 362 675" />
+          <path d="M 300 432 L 300 678" />
+        </g>
+
+        <g stroke-width="1.8" opacity="0.6">
+          <path d="M 300 376 Q 274 390 256 412 Q 248 434 257 460 Q 276 482 300 488 Q 324 482 343 460 Q 352 434 344 412 Q 326 390 300 376 Z" />
+          <path d="M 300 320 Q 246 344 214 396 Q 202 442 220 494 Q 252 538 300 552 Q 348 538 380 494 Q 398 442 386 396 Q 354 344 300 320 Z" />
+          <path d="M 300 264 Q 218 294 170 374 Q 154 446 180 528 Q 228 598 300 622 Q 372 598 420 528 Q 446 446 430 374 Q 382 294 300 264 Z" />
+        </g>
+      </g>
+
+      <g filter="url(#softGlow)">
+        <path d="M 172 382
+                 C 206 360 252 372 284 428
+                 C 262 460 222 474 190 458
+                 C 175 438 170 409 172 382 Z" fill="#f8fafc" stroke="#06090e" stroke-width="12" stroke-linejoin="round" />
+        <path d="M 172 382
+                 C 206 360 252 372 284 428
+                 C 262 460 222 474 190 458
+                 C 175 438 170 409 172 382 Z" fill="none" stroke="url(#spideyGrad)" stroke-width="3.6" stroke-linejoin="round" />
+
+        <path d="M 428 382
+                 C 394 360 348 372 316 428
+                 C 338 460 378 474 410 458
+                 C 425 438 430 409 428 382 Z" fill="#f8fafc" stroke="#06090e" stroke-width="12" stroke-linejoin="round" />
+        <path d="M 428 382
+                 C 394 360 348 372 316 428
+                 C 338 460 378 474 410 458
+                 C 425 438 430 409 428 382 Z" fill="none" stroke="url(#spideyGrad)" stroke-width="3.6" stroke-linejoin="round" />
+      </g>
+
+      <path d="M 130 220 L 470 220 L 340 490 L 180 490 Z" fill="url(#glassSheen)" />
+    </g>
+
+    <path d="M 300 218
+             C 386 218 456 276 462 368
+             C 467 444 436 518 394 584
+             C 366 628 332 658 300 668
+             C 268 658 234 628 206 584
+             C 164 518 133 444 138 368
+             C 144 276 214 218 300 218 Z" fill="none" stroke="url(#spideyGrad)" stroke-width="3.5" opacity="0.85" />
+  </g>
+</svg>
