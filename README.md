@@ -15,6 +15,7 @@
 <a id="about"></a>
 <img width="100%" src="docs/assets/svg/sec-about.svg" alt="About" />
 <img align="right" width="40%" src="docs/assets/svg/neighbourhood_terminal.svg" alt="PRAV terminal status" />
+<br/>
 
 <h3>Hey, I'm Praveen 👋</h3>
 
