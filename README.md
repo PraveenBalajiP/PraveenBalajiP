@@ -20,6 +20,7 @@ Along the way, I've learned that every bug has a story, every error teaches a le
 
 
 <br />
+<br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=1200&pause=1000&color=3fb950&repeat=false&vCenter=true&width=420&height=34&lines=SKILLS" alt="skills" />
 
@@ -66,6 +67,7 @@ Along the way, I've learned that every bug has a story, every error teaches a le
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
 </p>
 
+<br/><br/>
 ## <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=1200&pause=1000&color=3fb950&repeat=false&vCenter=true&width=420&height=34&lines=GitHub_Stats" alt="Github_stats" />
 
 <br/>
@@ -82,6 +84,7 @@ Along the way, I've learned that every bug has a story, every error teaches a le
 
 <br/>
 
+
 ## <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=1200&pause=1000&color=3fb950&repeat=false&vCenter=true&width=420&height=34&lines=CONTRIBUTION_ACTIVITY" alt="contri_act" />
 <br/>
 
@@ -89,7 +92,7 @@ Along the way, I've learned that every bug has a story, every error teaches a le
   <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PraveenBalajiP&theme=github_dark" alt="GitHub commits and contribution activity" />
 </p>
 
-
+<br/><br/>
 ## <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=1200&pause=1000&color=3fb950&repeat=false&vCenter=true&width=420&height=34&lines=CONTACT" alt="contact" />
 
 <br/>
@@ -99,5 +102,5 @@ Along the way, I've learned that every bug has a story, every error teaches a le
 </p>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=13&duration=2000&pause=5000&color=blue&repeat=true&vCenter=true&width=200&height=34&hCenter=true&lines=Bam! That's the wrap!!" alt="contact" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=13&duration=2000&pause=5000&color=58A6FF&repeat=true&vCenter=true&width=200&height=34&hCenter=true&lines=Bam! That's the wrap!!" alt="contact" />
 </p>
