@@ -63,15 +63,37 @@
   </defs>
 
   
-  <g fill="none" stroke="url(#chainGrad)" stroke-linecap="round">
-    <line x1="300" y1="0" x2="300" y2="122" stroke-width="6.5" stroke-dasharray="13 6" />
-    <line x1="300" y1="0" x2="300" y2="122" stroke-width="2" stroke="#f8fafc" stroke-dasharray="3 16" opacity="0.7" />
+ <g>
+  <!-- swing: the whole keychain moves from the top -->
+  <animateTransform attributeName="transform" type="rotate"
+    values="-8 300 0;8 300 0;-8 300 0" dur="3s" repeatCount="indefinite"
+    calcMode="spline" keyTimes="0;0.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"/>
+
+  <!-- chain links: red outline, silver centre -->
+  <g fill="none" stroke-linecap="round">
+    <g stroke="#E62429" stroke-width="20">
+      <rect x="279" y="-12" width="42" height="50" rx="21"/>
+      <path d="M300 30V62"/>
+      <rect x="279" y="54" width="42" height="50" rx="21"/>
+      <path d="M300 96V128"/>
+    </g>
+    <g stroke="#f1f5f9" stroke-width="9">
+      <rect x="279" y="-12" width="42" height="50" rx="21"/>
+      <path d="M300 30V62"/>
+      <rect x="279" y="54" width="42" height="50" rx="21"/>
+      <path d="M300 96V128"/>
+    </g>
   </g>
 
+  <!-- spin: flips around its vertical axis -->
+  <g transform="translate(300 0)">
+  <g>
+  <animateTransform attributeName="transform" type="scale"
+    values="1 1;0.71 1;0.05 1;-0.71 1;-1 1;-0.71 1;0.05 1;0.71 1;1 1"
+    dur="4s" repeatCount="indefinite"/>
+  <g transform="translate(-300 0)">
   <g filter="url(#locketShadow)">
-    <animateTransform attributeName="transform" type="rotate"
-      values="-2.2 300 142;2.2 300 142;-2.2 300 142"
-      dur="5.2s" repeatCount="indefinite"/>
+
     <g fill="none" stroke="url(#locketRim)" stroke-width="8">
       <circle cx="300" cy="146" r="24" />
     </g>
@@ -135,12 +157,16 @@
       <path d="M 130 220 L 470 220 L 340 490 L 180 490 Z" fill="url(#glassSheen)" />
     </g>
 
-    <path d="M 300 218
+        <path d="M 300 218
              C 386 218 456 276 462 368
              C 467 444 436 518 394 584
              C 366 628 332 658 300 668
              C 268 658 234 628 206 584
              C 164 518 133 444 138 368
              C 144 276 214 218 300 218 Z" fill="none" stroke="url(#spideyGrad)" stroke-width="3.5" opacity="0.85" />
+  </g>
+  </g>
+  </g>
+  </g>
   </g>
 </svg>
