@@ -14,19 +14,17 @@
 
 <a id="about"></a>
 <img width="100%" src="docs/assets/svg/sec-about.svg" alt="About" />
-<table>
-<tr>
-<td width="60%" valign="top">
+<img align="right" width="40%" src="docs/assets/svg/neighbourhood_terminal.svg" alt="PRAV terminal status" />
+
 <h3>Hey, I'm Praveen 👋</h3>
+
 <p>A Computer Science Engineer fascinated by what happens <b>under the hood</b>. I love turning curious ideas into working code, though rarely without a fight.</p>
+
 <p>🐞 Along the way, I've learned that every bug has a story,<br />📚 every error teaches a lesson,<br />↩️ and every <code>Ctrl + Z</code> is a quiet act of heroism.</p>
+
 <blockquote><i>"Somewhere out there, another version of me has everything figured out. This version? Still learning, still building, and making the most out of the uncertain plot twists."</i></blockquote>
-</td>
-<td width="40%" valign="middle">
-<img width="100%" src="docs/assets/svg/neighbourhood_terminal.svg" alt="PRAV terminal status" />
-</td>
-</tr>
-</table>
+
+<br clear="right" />
 
 <br/>
 <a id="stack"></a>
