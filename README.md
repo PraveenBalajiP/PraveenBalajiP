@@ -1,6 +1,5 @@
 <!-- TOP-RIGHT HANGING LOCKET -->
 <img align="right" src="docs/assets/images/hanging_locket.svg" width="84" alt="Spider-Man locket hanging from the top right corner" />
-
 <br />
 
 <!-- TYPEWRITER HEADING -->
@@ -56,7 +55,7 @@
 ![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
-<sub>`[ PRAV // ONLINE ] · [ GOOD VIBES LOADED ]`</sub>
+<sub>`[ PRAV => ONLINE ] · [ GOOD VIBES LOADED ]`</sub>
 
 <br clear="left" />
 
