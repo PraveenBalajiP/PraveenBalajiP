@@ -23,7 +23,7 @@
 
 <p>🐞 Along the way, I've learned that every bug has a story,<br />📚 every error teaches a lesson,<br />↩️ and every <code>Ctrl + Z</code> is a quiet act of heroism.</p>
 
-<blockquote><i>"Somewhere out there, another version of me has everything figured out. This version? Still learning, still building, and making the most out of the uncertain plot twists."</i></blockquote>
+<blockquote><i>"Somewhere out there, another version of me has everything figured out. This version of me??? Yeah, still learning, still building, and making the most out of the uncertain plot twists."</i></blockquote>
 
 <br clear="right" />
 
@@ -88,6 +88,7 @@
 <p align="center">
 <a href="https://github.com/PraveenBalajiP"><img src="https://img.shields.io/badge/GitHub-PraveenBalajiP-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
 <a href="https://www.linkedin.com/in/praveen-balaji-p14"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
+<a href="mailto:praveenbalajipb14@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 </p>
 
 <br/>
