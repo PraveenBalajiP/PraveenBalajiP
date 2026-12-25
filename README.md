@@ -68,7 +68,7 @@ Along the way, I've learned that every bug has a story, every error teaches a le
 </p>
 
 <br/>
-## <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=1200&pause=1000&color=3fb950&repeat=false&vCenter=true&width=420&height=34&lines=GitHub_Stats" alt="Github_stats" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=1200&pause=1000&color=3fb950&repeat=false&vCenter=true&width=420&height=34&lines=GitHub_Stats" alt="Github_stats" />
 
 <br/>
 <p align="center">
@@ -85,7 +85,7 @@ Along the way, I've learned that every bug has a story, every error teaches a le
 <br/>
 
 
-## <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=1200&pause=1000&color=3fb950&repeat=false&vCenter=true&width=420&height=34&lines=CONTRIBUTION_ACTIVITY" alt="contri_act" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=1200&pause=1000&color=3fb950&repeat=false&vCenter=true&width=420&height=34&lines=CONTRIBUTION_ACTIVITY" alt="contri_act" />
 <br/>
 
 <p align="center">
@@ -93,7 +93,7 @@ Along the way, I've learned that every bug has a story, every error teaches a le
 </p>
 
 <br/>
-## <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=1200&pause=1000&color=3fb950&repeat=false&vCenter=true&width=420&height=34&lines=CONTACT" alt="contact" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=1200&pause=1000&color=3fb950&repeat=false&vCenter=true&width=420&height=34&lines=CONTACT" alt="contact" />
 
 <br/>
 <p align="center">
