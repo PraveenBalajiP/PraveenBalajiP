@@ -78,7 +78,7 @@
 </p>
 
 <p align="center">
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PraveenBalajiP&theme=github_dark" alt="Contribution activity" />
+<img width="100%" src="docs/assets/svg/contributions.svg" alt="Contribution graph and activity overview" />
 </p>
 
 <br/>
