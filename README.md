@@ -6,7 +6,7 @@
 <img src="https://img.shields.io/badge/SYSTEM-ONLINE-3fb950?style=flat-square&labelColor=161b22" alt="System online" />
 <br />
 </p>
-<p align="left"><a href="#about"><img src="docs/assets/svg/bar-about.svg" width="22%" alt="about"></a><a href="#stack"><img src="docs/assets/svg/bar-stack.svg" width="22%" alt="stack"></a><a href="#stats"><img src="docs/assets/svg/bar-stats.svg" width="22%" alt="stats"></a><a href="#contact"><img src="docs/assets/svg/bar-contact.svg" width="22%" alt="contact"></a></p>
+<p align="left"><a href="#about"><img src="docs/assets/svg/bar-about.svg" width="20%" alt="about"></a><a href="#stack"><img src="docs/assets/svg/bar-stack.svg" width="20%" alt="stack"></a><a href="#stats"><img src="docs/assets/svg/bar-stats.svg" width="20%" alt="stats"></a><a href="#contact"><img src="docs/assets/svg/bar-contact.svg" width="20%" alt="contact"></a></p>
 <br/>
 <br/>
 <br clear="right" />
