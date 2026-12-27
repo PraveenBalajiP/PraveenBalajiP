@@ -22,7 +22,7 @@
 
 <p>🐞 Along the way, I've learned that every bug has a story,<br />📚 every error teaches a lesson,<br />↩️ and every <code>Ctrl + Z</code> is a quiet act of heroism.</p>
 
-<blockquote><i>"Somewhere out there, another version of me has everything figured out. This version of me??? Yeah, still learning, still building, and making the most out of the uncertain plot twists."</i></blockquote>
+<blockquote><i>"Somewhere out there, another version of me has everything figured out. This version of me??? Yeah, still learning, still building, and making the most out of the uncertained plot twists."</i></blockquote>
 
 <br clear="right" />
 
