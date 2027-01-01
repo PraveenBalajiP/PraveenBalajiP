@@ -13,20 +13,20 @@
 <text x="40" y="122.0" font-size="9" fill="#8b949e" text-anchor="end" font-weight="400">93</text>
 <line x1="48" y1="88.0" x2="640" y2="88.0" stroke="#21262d" stroke-width="1" stroke-linecap="round"/>
 <text x="40" y="91.0" font-size="9" fill="#8b949e" text-anchor="end" font-weight="400">124</text>
-<path d="M48.0,212 L48.0,132.0 L101.8,187.0 L155.6,134.0 L209.5,123.0 L263.3,185.0 L317.1,212.0 L370.9,212.0 L424.7,210.0 L478.5,204.0 L532.4,90.0 L586.2,100.0 L640.0,146.0 L640.0,212Z" fill="#E62429" fill-opacity=".25"/>
-<path d="M48.0,132.0 L101.8,187.0 L155.6,134.0 L209.5,123.0 L263.3,185.0 L317.1,212.0 L370.9,212.0 L424.7,210.0 L478.5,204.0 L532.4,90.0 L586.2,100.0 L640.0,146.0" fill="none" stroke="#E62429" stroke-width="2" stroke-linejoin="round"/>
-<text x="48.0" y="228" font-size="9" fill="#8b949e" text-anchor="middle" font-weight="400">Jan</text>
-<text x="101.8" y="228" font-size="9" fill="#8b949e" text-anchor="middle" font-weight="400">Feb</text>
-<text x="155.6" y="228" font-size="9" fill="#8b949e" text-anchor="middle" font-weight="400">Mar</text>
-<text x="209.5" y="228" font-size="9" fill="#8b949e" text-anchor="middle" font-weight="400">Apr</text>
-<text x="263.3" y="228" font-size="9" fill="#8b949e" text-anchor="middle" font-weight="400">May</text>
-<text x="317.1" y="228" font-size="9" fill="#8b949e" text-anchor="middle" font-weight="400">Jun</text>
-<text x="370.9" y="228" font-size="9" fill="#8b949e" text-anchor="middle" font-weight="400">Jul</text>
-<text x="424.7" y="228" font-size="9" fill="#8b949e" text-anchor="middle" font-weight="400">Aug</text>
-<text x="478.5" y="228" font-size="9" fill="#8b949e" text-anchor="middle" font-weight="400">Sep</text>
-<text x="532.4" y="228" font-size="9" fill="#8b949e" text-anchor="middle" font-weight="400">Oct</text>
-<text x="586.2" y="228" font-size="9" fill="#8b949e" text-anchor="middle" font-weight="400">Nov</text>
-<text x="640.0" y="228" font-size="9" fill="#8b949e" text-anchor="middle" font-weight="400">Dec</text>
+<path d="M48.0,212 L48.0,187.0 L101.8,134.0 L155.6,123.0 L209.5,185.0 L263.3,212.0 L317.1,212.0 L370.9,210.0 L424.7,204.0 L478.5,90.0 L532.4,100.0 L586.2,146.0 L640.0,212.0 L640.0,212Z" fill="#E62429" fill-opacity=".25"/>
+<path d="M48.0,187.0 L101.8,134.0 L155.6,123.0 L209.5,185.0 L263.3,212.0 L317.1,212.0 L370.9,210.0 L424.7,204.0 L478.5,90.0 L532.4,100.0 L586.2,146.0 L640.0,212.0" fill="none" stroke="#E62429" stroke-width="2" stroke-linejoin="round"/>
+<text x="48.0" y="228" font-size="9" fill="#8b949e" text-anchor="middle" font-weight="400">Feb</text>
+<text x="101.8" y="228" font-size="9" fill="#8b949e" text-anchor="middle" font-weight="400">Mar</text>
+<text x="155.6" y="228" font-size="9" fill="#8b949e" text-anchor="middle" font-weight="400">Apr</text>
+<text x="209.5" y="228" font-size="9" fill="#8b949e" text-anchor="middle" font-weight="400">May</text>
+<text x="263.3" y="228" font-size="9" fill="#8b949e" text-anchor="middle" font-weight="400">Jun</text>
+<text x="317.1" y="228" font-size="9" fill="#8b949e" text-anchor="middle" font-weight="400">Jul</text>
+<text x="370.9" y="228" font-size="9" fill="#8b949e" text-anchor="middle" font-weight="400">Aug</text>
+<text x="424.7" y="228" font-size="9" fill="#8b949e" text-anchor="middle" font-weight="400">Sep</text>
+<text x="478.5" y="228" font-size="9" fill="#8b949e" text-anchor="middle" font-weight="400">Oct</text>
+<text x="532.4" y="228" font-size="9" fill="#8b949e" text-anchor="middle" font-weight="400">Nov</text>
+<text x="586.2" y="228" font-size="9" fill="#8b949e" text-anchor="middle" font-weight="400">Dec</text>
+<text x="640.0" y="228" font-size="9" fill="#8b949e" text-anchor="middle" font-weight="400">Jan</text>
 <line x1="674" y1="20" x2="674" y2="230" stroke="#30363d" stroke-width="1" stroke-linecap="round"/>
 <line x1="767" y1="125" x2="907" y2="125" stroke="#3fb950" stroke-width="2" stroke-linecap="round"/>
 <line x1="837" y1="55" x2="837" y2="195" stroke="#3fb950" stroke-width="2" stroke-linecap="round"/>
